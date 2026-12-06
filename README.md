@@ -5,11 +5,14 @@ This repository contains the LTspice schematic and simulation results for a Bipo
 
 ## Files Included
 * `EXP 2 POTENTIAL DIVIDER BIAS.asc` – LTspice circuit schematic file.
-* `bjt potential divider bias.png` – Screenshot of the circuit diagram and/or simulation waveforms.
-* `bjt potential divider bias operating...` – DC operating point (`.op`) simulation output.
+* `bjt potential divider bias.png` – Screenshot of the circuit diagram.
+* `bjt potential divider bias operating point.png` – DC operating point (`.op`) simulation output.
 
-## Circuit Preview
+## Circuit Diagram
 ![BJT Potential Divider Bias Circuit](./bjt%20potential%20divider%20bias.png)
+
+## DC Operating Point Output
+![DC Operating Point Results](./bjt%20potential%20divider%20bias%20operating%20point.png)
 
 ## Objectives
 * Determine the Q-point (Ic and Vce) of the BJT using DC operating point analysis.
